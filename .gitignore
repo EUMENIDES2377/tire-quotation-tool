@@ -1,0 +1,11 @@
+*
+!.gitignore
+!app.py
+!engine.py
+!gallery.py
+!price_grid.py
+!requirements.txt
+!build.ps1
+!install.ps1
+!README.md
+!demo.py
